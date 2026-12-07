@@ -1,6 +1,6 @@
 # 🛰️ AIOps Enabled Secure IoT & Electronics Monitoring System
 
-[![CI/CD](https://github.com/aftonis/khaled-abubukker/actions/workflows/ci.yml/badge.svg)](https://github.com/aftonis/khaled-abubukker/actions)
+[![CI/CD](https://github.com/khaledabubukker/aiops-iot-monitoring/actions/workflows/ci.yml/badge.svg)](https://github.com/khaledabubukker/aiops-iot-monitoring/actions)
 [![Docker Hub](https://img.shields.io/docker/v/abubukker/aiops-iot-monitoring?label=Docker%20Hub)](https://hub.docker.com/r/abubukker/aiops-iot-monitoring)
 [![Python](https://img.shields.io/badge/python-3.11-blue)](https://python.org)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -14,8 +14,8 @@ A production-grade AIOps platform that monitors simulated warehouse IoT devices 
 ## Quick Start (Local)
 
 ```bash
-git clone https://github.com/aftonis/khaled-abubukker.git
-cd khaled-abubukker
+git clone https://github.com/khaledabubukker/aiops-iot-monitoring.git
+cd aiops-iot-monitoring
 cp .env.example .env          # edit if needed
 pip install -r requirements.txt
 ```
